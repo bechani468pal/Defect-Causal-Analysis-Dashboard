@@ -14,12 +14,12 @@ It helps QA teams identify frequently occurring defects, investigate root causes
 - Support data-driven quality improvement decisions.
 
 ## Technologies Used
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
 - Chart.js
-- PapaParse
-- CSV and JSON
+- CSV and JSON data handling
+- GitHub Pages for deployment
 
 ## Features
 1. Import defect data using CSV and JSON files.
@@ -74,3 +74,12 @@ The Defect Causal Analysis Dashboard transforms raw software defect data into me
 
 ## Author
 Developed as a Software Quality Analysis Project.
+
+## Live Demo
+
+**Live Website:** https://bechani468pal.github.io/Defect-Causal-Analysis-Dashboard/
+
+**GitHub Repository:** https://github.com/bechani468pal/Defect-Causal-Analysis-Dashboard
+
+## Deployment
+This project is hosted using GitHub Pages.
