@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defect Causal Analysis Dashboard</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- PapaParse for CSV Import -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>Defect Causal Analysis</h1>
+            <p>Software Quality Monitoring & Root Cause Analysis</p>
+        </div>
+        <span class="status">QA Analytics Dashboard</span>
+    </header>
+
+    <main class="container">
+
+        <!-- Import Section -->
+        <section class="panel">
+            <h2>Import Defect Data</h2>
+            <p>Upload your defect records in CSV or JSON format.</p>
+
+            <input type="file" id="fileInput" accept=".csv,.json">
+            <button id="uploadBtn">Import Data</button>
+            <p id="uploadStatus">Using sample defect data.</p>
+        </section>
+
+        <!-- Filters -->
+        <section class="panel filters">
+            <h2>Filter Defects</h2>
+
+            <div class="filter-controls">
+                <div>
+                    <label for="startDate">Start Date</label>
+                    <input type="date" id="startDate">
+                </div>
+
+                <div>
+                    <label for="endDate">End Date</label>
+                    <input type="date" id="endDate">
+                </div>
+
+                <div>
+                    <label for="severityFilter">Severity</label>
+                    <select id="severityFilter">
+                        <option value="All">All Severities</option>
+                        <option value="Critical">Critical</option>
+                        <option value="High">High</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Low">Low</option>
+                    </select>
+                </div>
+
+                <button id="applyFilter">Apply Filters</button>
+                <button id="resetFilter" class="secondary-btn">Reset</button>
+            </div>
+        </section>
+
+        <!-- Summary Cards -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <h3>Total Defects</h3>
+                <p id="totalDefects">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Critical Defects</h3>
+                <p id="criticalDefects">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Defect Categories</h3>
+                <p id="totalCategories">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Top Category</h3>
+                <p id="topCategory">-</p>
+            </div>
+
+        </section>
+
+        <!-- Pareto Chart -->
+        <section class="panel">
+            <h2>Pareto Analysis</h2>
+            <p>Defect frequency and cumulative percentage by category.</p>
+
+            <div class="chart-container">
+                <canvas id="paretoChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Ishikawa Diagram -->
+        <section class="panel">
+            <h2>Ishikawa Cause-and-Effect Analysis</h2>
+            <p>Select a defect category to investigate its possible root causes.</p>
+
+            <label for="categorySelect">Select Defect Category:</label>
+            <select id="categorySelect"></select>
+
+            <div class="fishbone-container">
+                <canvas id="fishboneCanvas" width="1000" height="550"></canvas>
+            </div>
+        </section>
+
+        <!-- Recommendations -->
+        <section class="panel">
+            <h2>Top Defect Categories & Improvement Actions</h2>
+            <div id="recommendations">
+                <p>Recommendations will appear here.</p>
+            </div>
+        </section>
+
+        <!-- Defect Records -->
+        <section class="panel">
+            <h2>Defect Records</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Defect ID</th>
+                            <th>Category</th>
+                            <th>Severity</th>
+                            <th>Root Cause</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="defectTableBody"></tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Defect Causal Analysis Dashboard | Software Quality Assurance Project</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

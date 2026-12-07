@@ -1,0 +1,32 @@
+
+defect_id,category,severity,root_cause,date
+D001,UI Bug,Critical,Incorrect CSS configuration,2026-11-01
+D002,UI Bug,High,Missing UI validation,2026-11-02
+D003,Performance,High,Unoptimized database queries,2026-11-03
+D004,Security,Critical,Weak authentication logic,2026-11-04
+D005,UI Bug,Medium,Incorrect CSS configuration,2026-11-05
+D006,Database,High,Improper database indexing,2026-11-06
+D007,Performance,Critical,Unoptimized database queries,2026-11-07
+D008,UI Bug,High,Missing UI validation,2026-11-08
+D009,Testing,Medium,Insufficient test coverage,2026-11-09
+D010,Security,Critical,Weak authentication logic,2026-11-10
+D011,Database,Medium,Improper database indexing,2026-11-11
+D012,UI Bug,Low,Incorrect CSS configuration,2026-11-12
+D013,Performance,High,Unoptimized database queries,2026-11-13
+D014,Testing,High,Insufficient test coverage,2026-11-14
+D015,Database,Critical,Improper database indexing,2026-11-15
+D016,UI Bug,Medium,Missing UI validation,2026-11-16
+D017,Security,High,Weak authentication logic,2026-11-17
+D018,Performance,Medium,Unoptimized database queries,2026-11-18
+D019,Testing,Low,Insufficient test coverage,2026-11-19
+D020,UI Bug,Critical,Incorrect CSS configuration,2026-11-20
+D021,Database,High,Improper database indexing,2026-11-21
+D022,Performance,Low,Unoptimized database queries,2026-11-22
+D023,Security,Medium,Weak authentication logic,2026-11-23
+D024,Testing,Medium,Insufficient test coverage,2026-11-24
+D025,UI Bug,High,Missing UI validation,2026-11-25
+D026,Database,Low,Improper database indexing,2026-11-26
+D027,Performance,High,Unoptimized database queries,2026-11-27
+D028,Security,High,Weak authentication logic,2026-11-28
+D029,Testing,Critical,Insufficient test coverage,2026-11-29
+D030,UI Bug,Medium,Incorrect CSS configuration,2026-11-30
